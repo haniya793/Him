@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday 🤍</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="bg-hearts">
+<div class="heart h1"></div>
+<div class="heart h2"></div>
+<div class="heart h3"></div>
+<div class="heart h4"></div>
+</div>
+<div class="sparkle s1">✦</div>
+<div class="sparkle s2">✧</div>
+<div class="sparkle s3">✦</div>
+<div class="sparkle s4">✧</div>
+<div class="sparkle s5">✦</div>
+<div class="sparkle s6">✧</div>
+<div class="sparkle s7">✦</div>
+<div class="sparkle s8">✧</div>
+<div class="sparkle s9">✦</div>
+<div class="sparkle s10">✧</div>
+<div class="sparkle s11">✦</div>
+<div class="sparkle s12">✧</div>
+<div class="card">
+
+<div class="bow">🎀</div>
+
+<h1>
+Happy Birthday
+</h1>
+
+<p class="subtitle">
+A Little Surprise For GMG 🤍
+</p>
+
+<div class="ecg">
+❤────────╮╭────────❤
+</div>
+
+<input
+type="password"
+id="pass"
+placeholder="Enter Passcode">
+
+<button onclick="unlock()">
+Unlock 🤍
+</button>
+
+<p id="error"></p>
+
+</div>
+<div id="page2" class="page" style="display:none;">
+
+<div class="card">
+
+<div class="bow">🎀</div>
+
+<h1>One Question... 🤍</h1>
+
+<p class="subtitle">
+Are you ready to open this little surprise? 🌷
+</p>
+
+<div style="margin-top:30px;">
+
+<button onclick="yesPage()">
+Yes 🤍
+</button>
+
+<button id="noBtn"
+onclick="moveNo()"
+style="margin-top:15px;background:#FFFDFB;color:#7A1F3D;border:2px solid #7A1F3D;">
+
+No 🌷
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+<div id="page3" class="page" style="display:none;">
+
+<div class="card">
+
+<div class="bow">🎀</div>
+
+<h1>Someone Special 🌷</h1>
+
+<img
+src=""
+id="birthdayPic"
+style="width:100%;border-radius:25px;border:4px solid #7A1F3D;margin:25px 0;">
+
+<p class="subtitle">
+Always Keep Smiling & Shining,
+Dear GMG 🤍✨
+</p>
+
+<button onclick="page4()">
+Next ➜
+</button>
+
+</div>
+
+</div>
+<div id="page4" class="page" style="display:none;">
+
+<div class="card">
+
+<div class="bow">🎀</div>
+
+<h1>Dear Changez Khan 🌷</h1>
+
+<p class="subtitle" style="line-height:1.9;">
+
+May Allah bless u with every happiness in this life and the Hereafter. ✨🤍🫧
+
+<br><br>
+
+May He always keep u safe from every hardship and make u among His most beloved servants.
+
+<br><br>
+
+May all ur worries stay far away, and may success always find its way to u. 🫶🏼🕊️
+
+</p>
+
+<button onclick="page5()">
+Next ➜
+</button>
+
+</div>
+
+</div>
+<div id="page5" class="page" style="display:none;">
+
+<div class="card">
+
+<div class="bow">🎀</div>
+
+<h1>Happy Birthday 🤍</h1>
+
+<p class="subtitle" style="line-height:1.9;">
+
+Happy Happy Returns of the Day, Dear Gentleman. 🍂💖
+
+<br><br>
+
+I know there's nothing between us, yet you'll always hold a special place in my heart. ❤‍🩹
+
+<br><br>
+
+I don't know whether it's admiration, attraction, obsession, or something I can't even explain...
+
+</p>
+
+<button onclick="page6()">
+Next ➜
+</button>
+
+</div>
+
+</div>
+<div id="page6" class="page" style="display:none;">
+
+<div class="card">
+
+<div class="bow">🎀</div>
+
+<h1>From My Heart 🤍</h1>
+
+<p class="subtitle" style="line-height:1.9;">
+
+I know I may mean nothing to u, but to me, you're truly someone very special. 💮🫀
+
+<br><br>
+
+U know what? I don't think anyone has ever imagined or thought about you as much as I have... and it's only for u. ❤🌷
+
+<br><br>
+
+May Allah shower u with endless happiness. Ameen. 💞
+
+</p>
+
+<button onclick="page7()">
+Next ➜
+</button>
+
+</div>
+
+</div>
+<div id="page7" class="page" style="display:none;">
+
+<div class="card">
+
+<div class="bow">🎀</div>
+
+<h1>My Prayer For You 🤍</h1>
+
+<p class="subtitle" style="line-height:1.9;">
+
+May Allah bless u with a long, beautiful life filled with faith, peace and His countless blessings. Ameen. 🕊️✨
+
+<br><br>
+
+May u always stay happy, smiling, and surrounded by ur family with love and peace. ❤️💫💕
+
+<br><br>
+
+May Allah bless your destiny, grant you goodness in every step of life, and keep that beautiful smile on your face forever. 💝
+
+</p>
+
+<button onclick="page8()">
+Next ➜
+</button>
+
+</div>
+
+</div>
+<div id="page8" class="page" style="display:none;">
+
+<div class="card">
+
+<div class="bow">🎀</div>
+
+<h1>Happy Birthday! 🎂🤍</h1>
+
+<p class="subtitle" style="line-height:2;">
+
+On your special day, I hope u feel celebrated and loved because u truly deserve all the happiness in the world. 🌸🤍
+
+<br><br>
+
+It's a very special day... because it's **your** day. ✨🫶🏼🍂
+
+<br><br>
+
+May Allah always protect u, bless every step of your life, and keep your smile forever. Ameen. 🌷🕊️
+
+<br><br>
+
+🥳 Happy Happy Boddddyyyyyy Dear Khrrroooosssss!! 🎂💖
+
+</p>
+
+<h2 style="margin-top:30px;color:#7A1F3D;">
+From<br>🌷 No One 🤍
+</h2>
+
+<p style="margin-top:20px;font-size:24px;">
+✨ 🤍 🌷 🎀 🌹 🤍 ✨
+</p>
+
+</div>
+
+</div>
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+<script src="script.js"></script>
+
+</body>
+
+</html>
